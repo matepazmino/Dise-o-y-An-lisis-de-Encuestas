@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Proyectos de Consultoría en Encuestas</title>
+
+<style>
+
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{font-family:system-ui,sans-serif;font-size:15px;line-height:1.7;color:#1a1a1a;background:#f5f4f0;max-width:900px;margin:0 auto;padding:1.5rem 1rem 3rem}
+
+h2{font-size:18px;font-weight:500;margin:2rem 0 0.75rem}
+
+h3{font-size:15px;font-weight:500;margin:1.25rem 0 0.5rem}
+
+p{margin-bottom:0.75rem}
+
+.subtitle{font-size:13px;color:#666;margin-bottom:1.5rem}
+
+.nav{display:flex;flex-wrap:wrap;gap:8px;margin:1.5rem 0 2rem;border-bottom:1px solid #ddd;padding-bottom:1rem}
+
+.nav-btn{background:transparent;border:1px solid #ccc;border-radius:8px;padding:5px 14px;font-size:13px;cursor:pointer;color:#555;transition:all 0.15s}
+
+.nav-btn:hover,.nav-btn.active{background:#eee;color:#1a1a1a;border-color:#999}
+
+.section{display:none}
+
+.section.active{display:block}
+
+.card{background:#fff;border:1px solid #e0e0e0;border-radius:12px;padding:1rem 1.25rem;margin-bottom:1rem}
+
+.badge{display:inline-block;font-size:12px;padding:3px 10px;border-radius:8px;margin-bottom:0.75rem;font-weight:500}
+
+.badge-blue{background:#E6F1FB;color:#0C447C}
+
+.badge-teal{background:#E1F5EE;color:#085041}
+
+.badge-amber{background:#FAEEDA;color:#633806}
+
+.badge-purple{background:#EEEDFE;color:#3C3489}
+
+.badge-coral{background:#FAECE7;color:#712B13}
+
+.tag{display:inline-block;font-size:11px;padding:2px 8px;border-radius:4px;margin:2px 3px 2px 0;background:#f0ede8;color:#555;border:1px solid #ddd}
+
+.checklist{list-style:none;padding:0}
+
+.checklist li{padding:6px 0;border-bottom:1px solid #eee;font-size:14px;display:flex;gap:8px}
+
+.checklist li:last-child{border-bottom:none}
+
+.check{color:#1D9E75;font-size:13px;flex-shrink:0;margin-top:3px}
+
+.example-box{background:#f5f4f0;border-left:2px solid #7F77DD;padding:0.75rem 1rem;margin:1rem 0;font-size:13px}
+
+.example-label{font-size:11px;font-weight:500;color:#534AB7;text-transform:uppercase;letter-spacing:0.04em;margin-bottom:0.4rem}
+
+.table-wrap{overflow-x:auto;margin:1rem 0}
+
+table{width:100%;border-collapse:collapse;font-size:13px}
+
+th{text-align:left;padding:8px 10px;border-bottom:1px solid #ccc;color:#555;font-weight:500}
+
+td{padding:7px 10px;border-bottom:1px solid #eee;vertical-align:top}
+
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin:1rem 0}
+
+.hero{background:#fff;border-radius:12px;padding:1.25rem 1.5rem;margin-bottom:1.5rem;border:1px solid #e0e0e0}
+
+.flow{display:flex;align-items:stretch;min-width:500px;overflow-x:auto}
+
+.flow-item{flex:1;text-align:center;padding:10px 8px;border-right:1px solid #eee}
+
+.flow-item:last-child{border-right:none}
+
+code{font-family:monospace;font-size:12px;background:#f0ede8;padding:1px 5px;border-radius:4px}
+
+</style>
+
+</head>
+
+<body>
+
+
+
+<h2 style="margin-top:0">Proyectos de consultoría en diseño y análisis de encuestas</h2>
+
+<p class="subtitle">Guía de referencia para estudiantes — 6to semestre, Ciencia Política y Relaciones Internacionales</p>
+
+
+
+<div class="nav">
+
+  <button class="nav-btn active" onclick="show('intro')">Introducción</button>
+
+  <button class="nav-btn" onclick="show('propuesta')">1. Propuesta</button>
+
+  <button class="nav-btn" onclick="show('problema')">2. Planteamiento del problema</button>
+
+  <button class="nav-btn" onclick="show('justificacion')">3. Justificación con datos</button>
+
+  <button class="nav-btn" onclick="show('operacional')">4. Operacionalización</button>
+
+  <button class="nav-btn" onclick="show('codebook')">5. Codebook</button>
+
+</div>
+
+
+
+<!-- INTRO -->
+
+<div id="intro" class="section active">
+
+  <div class="hero">
+
+    <p style="font-size:14px;color:#666;margin-bottom:0.5rem">¿Qué es una consultoría de encuestas?</p>
+
+    <p>Un proyecto de consultoría en encuestas es un encargo técnico formal donde una organización cliente —como el BID, USAID, o un ministerio— contrata a un equipo para diseñar, ejecutar y analizar una encuesta orientada a la toma de decisiones de política pública.</p>
+
+    <p style="margin-bottom:0">A diferencia de una investigación académica, el producto final debe ser útil, comprensible y accionable para el cliente. Eso impone estándares estrictos de claridad, rigor y presentación.</p>
+
+  </div>
+
+
+
+  <div class="grid2">
+
+    <div class="card">
+
+      <div class="badge badge-blue">Clientes típicos</div>
+
+      <p style="font-size:13px;color:#666">BID · USAID · PNUD · Banco Mundial · Ministerios · ONGs internacionales · Gobiernos locales · Fundaciones privadas</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="badge badge-teal">Entregables del curso</div>
+
+      <p style="font-size:13px;color:#666">Propuesta · Planteamiento del problema · Justificación con datos · Operacionalización de variables · Codebook</p>
+
+    </div>
+
+  </div>
+
+
+
+  <h3>Lógica del proceso</h3>
+
+  <div class="card" style="overflow-x:auto">
+
+    <div class="flow">
+
+      <div class="flow-item">
+
+        <div class="badge badge-purple" style="display:block;margin-bottom:6px">Propuesta</div>
+
+        <p style="font-size:12px;color:#666">¿Qué se va a hacer y por qué?</p>
+
+      </div>
+
+      <div class="flow-item">
+
+        <div class="badge badge-coral" style="display:block;margin-bottom:6px">Problema</div>
+
+        <p style="font-size:12px;color:#666">¿Cuál es la brecha de conocimiento?</p>
+
+      </div>
+
+      <div class="flow-item">
+
+        <div class="badge badge-amber" style="display:block;margin-bottom:6px">Justificación</div>
+
+        <p style="font-size:12px;color:#666">¿Por qué importa? Datos que lo demuestran.</p>
+
+      </div>
+
+      <div class="flow-item">
+
+        <div class="badge badge-teal" style="display:block;margin-bottom:6px">Operac.</div>
+
+        <p style="font-size:12px;color:#666">¿Cómo se mide lo que interesa?</p>
+
+      </div>
+
+      <div class="flow-item">
+
+        <div class="badge badge-blue" style="display:block;margin-bottom:6px">Codebook</div>
+
+        <p style="font-size:12px;color:#666">Documentación técnica de variables.</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <h3>Contexto institucional</h3>
+
+  <p style="font-size:14px">Los organismos como el BID o USAID financian encuestas para evaluar programas, diagnosticar problemas o apoyar el diseño de intervenciones. Antes de aprobar recursos, exigen:</p>
+
+  <ul class="checklist">
+
+    <li><span class="check">▸</span>Relevancia política y social clara</li>
+
+    <li><span class="check">▸</span>Marco conceptual sólido y medición rigurosa</li>
+
+    <li><span class="check">▸</span>Diseño muestral transparente y justificado</li>
+
+    <li><span class="check">▸</span>Instrumentos técnicamente bien construidos</li>
+
+    <li><span class="check">▸</span>Documentación completa y reproducible</li>
+
+  </ul>
+
+</div>
+
+
+
+<!-- PROPUESTA -->
+
+<div id="propuesta" class="section">
+
+  <div class="badge badge-purple">Entregable 1</div>
+
+  <h2 style="margin-top:0.25rem">Propuesta de consultoría</h2>
+
+  <p style="color:#666;font-size:14px">Documento que describe el proyecto al cliente antes de que lo apruebe. Debe ser conciso, técnico y persuasivo.</p>
+
+
+
+  <h3>Estructura estándar</h3>
+
+  <div class="table-wrap">
+
+    <table>
+
+      <thead><tr><th>Sección</th><th>Contenido</th><th>Extensión aprox.</th></tr></thead>
+
+      <tbody>
+
+        <tr><td><strong>Resumen ejecutivo</strong></td><td>Síntesis del proyecto en 3–5 oraciones. Problema, enfoque, producto.</td><td>½ página</td></tr>
+
+        <tr><td><strong>Antecedentes</strong></td><td>Contexto del problema. Por qué este tema, por qué ahora, por qué este cliente.</td><td>1 página</td></tr>
+
+        <tr><td><strong>Objetivos</strong></td><td>Objetivo general + 3–4 específicos. Formulados en términos medibles.</td><td>½ página</td></tr>
+
+        <tr><td><strong>Metodología</strong></td><td>Tipo de encuesta, diseño muestral, método de recolección, análisis previsto.</td><td>1–2 páginas</td></tr>
+
+        <tr><td><strong>Productos esperados</strong></td><td>Lista de entregables con fechas (base de datos, informe, presentación, etc.).</td><td>½ página</td></tr>
+
+        <tr><td><strong>Equipo</strong></td><td>Perfiles del equipo consultor. Competencias relevantes.</td><td>½ página</td></tr>
+
+        <tr><td><strong>Presupuesto</strong></td><td>Estimado de costos por componente (trabajo de campo, análisis, logística).</td><td>½ página</td></tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+
+
+  <div class="example-box">
+
+    <div class="example-label">Ejemplo de objetivo bien formulado</div>
+
+    <p style="margin:0">"Medir el nivel de confianza institucional hacia los gobiernos locales en municipios rurales de Ecuador, diferenciando por género, nivel educativo y exposición a programas de transferencia condicionada, para informar el rediseño de la estrategia comunicacional del programa X."</p>
+
+  </div>
+
+
+
+  <h3>Tono y estilo</h3>
+
+  <div class="grid2">
+
+    <div class="card">
+
+      <div class="badge badge-teal">Usar</div>
+
+      <p style="font-size:13px">Voz activa · Verbos precisos (analizar, medir, estimar, comparar) · Lenguaje técnico sin jerga innecesaria · Referencias a estándares del sector (AAPOR, WAPOR)</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="badge badge-coral">Evitar</div>
+
+      <p style="font-size:13px">Promesas vagas ("se analizará a profundidad") · Adjetivos grandilocuentes · Errores ortográficos · Afirmaciones sin respaldo</p>
+
+    </div>
+
+  </div>
+
+
+
+  <h3>Lista de verificación</h3>
+
+  <ul class="checklist">
+
+    <li><span class="check">✓</span>El resumen ejecutivo puede leerse de forma independiente</li>
+
+    <li><span class="check">✓</span>Los objetivos específicos se pueden operacionalizar en preguntas de encuesta</li>
+
+    <li><span class="check">✓</span>La metodología menciona universo, marco muestral y tamaño de muestra</li>
+
+    <li><span class="check">✓</span>Los productos tienen fechas concretas</li>
+
+    <li><span class="check">✓</span>El presupuesto cubre todas las fases del proyecto</li>
+
+    <li><span class="check">✓</span>El documento no supera las 10 páginas (sin anexos)</li>
+
+  </ul>
+
+</div>
+
+
+
+<!-- PROBLEMA -->
+
+<div id="problema" class="section">
+
+  <div class="badge badge-coral">Entregable 2</div>
+
+  <h2 style="margin-top:0.25rem">Planteamiento del problema</h2>
+
+  <p style="color:#666;font-size:14px">Define qué se quiere conocer, por qué no se sabe aún y qué consecuencias tiene esa ignorancia.</p>
+
+
+
+  <div class="card">
+
+    <h3 style="margin-top:0">1. Situación problemática</h3>
+
+    <p style="font-size:14px">Describe el fenómeno de interés en su contexto. No es una lista de males del mundo: es la descripción acotada del objeto de estudio y sus manifestaciones observables.</p>
+
+    <div class="example-box">
+
+      <div class="example-label">Ejemplo</div>
+
+      <p style="margin:0;font-size:13px">"La participación electoral en municipios rurales andinos ha disminuido en tres ciclos consecutivos (2014–2023). A pesar de esta tendencia, no existe evidencia sistemática sobre los factores actitudinales que la explican desde la perspectiva del votante."</p>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="card">
+
+    <h3 style="margin-top:0">2. Pregunta de investigación</h3>
+
+    <p style="font-size:14px">Debe ser empíricamente respondible con una encuesta. Una buena pregunta es específica, delimita el universo y señala las variables centrales.</p>
+
+    <div class="table-wrap">
+
+      <table>
+
+        <thead><tr><th>Pregunta débil</th><th>Pregunta mejorada</th></tr></thead>
+
+        <tbody>
+
+          <tr><td style="color:#A32D2D">"¿Por qué no confía la gente en el gobierno?"</td><td style="color:#0F6E56">"¿En qué medida la percepción de corrupción local predice la confianza en el gobierno municipal, controlando por victimización y satisfacción con servicios básicos, en zonas urbanas del Ecuador en 2024?"</td></tr>
+
+          <tr><td style="color:#A32D2D">"¿Cuál es la cultura política del Ecuador?"</td><td style="color:#0F6E56">"¿Qué factores sociodemográficos predicen el apoyo a la democracia como sistema de gobierno entre adultos jóvenes ecuatorianos (18–29 años)?"</td></tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </div>
+
+
+
+  <div class="card">
+
+    <h3 style="margin-top:0">3. Brecha de conocimiento</h3>
+
+    <p style="font-size:14px">Muestra que la pregunta no está resuelta en la literatura o los datos disponibles. No es suficiente decir que "no hay estudios": hay que demostrar qué sí existe y qué falta.</p>
+
+  </div>
+
+
+
+  <div class="card">
+
+    <h3 style="margin-top:0">4. Relevancia para el cliente</h3>
+
+    <p style="font-size:14px">¿Qué decisión de política pública o de programa se puede mejorar con esta información? Esta sección conecta el problema académico con la utilidad institucional.</p>
+
+  </div>
+
+
+
+  <h3>Lista de verificación</h3>
+
+  <ul class="checklist">
+
+    <li><span class="check">✓</span>La pregunta central es una sola oración, específica y medible</li>
+
+    <li><span class="check">✓</span>Se delimita el universo (quiénes, dónde, cuándo)</li>
+
+    <li><span class="check">✓</span>Se identifica al menos una variable independiente y una dependiente</li>
+
+    <li><span class="check">✓</span>Se menciona qué información existente es insuficiente o inexistente</li>
+
+    <li><span class="check">✓</span>El planteamiento se puede leer sin conocer el resto del documento</li>
+
+  </ul>
+
+</div>
+
+
+
+<!-- JUSTIFICACION -->
+
+<div id="justificacion" class="section">
+
+  <div class="badge badge-amber">Entregable 3</div>
+
+  <h2 style="margin-top:0.25rem">Justificación con datos</h2>
+
+  <p style="color:#666;font-size:14px">Demuestra, con evidencia cuantitativa existente, que el problema es real, relevante y suficientemente importante para ameritar recursos.</p>
+
+
+
+  <h3>Fuentes de datos secundarios recomendadas</h3>
+
+  <div class="grid2">
+
+    <div class="card">
+
+      <div class="badge badge-blue">Opinión pública y cultura política</div>
+
+      <p style="font-size:13px;color:#666">LAPOP/Barómetro de las Américas · Latinobarómetro · World Values Survey · Eurobarómetro · CEDATOS (Ecuador)</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="badge badge-teal">Indicadores socioeconómicos</div>
+
+      <p style="font-size:13px;color:#666">Banco Mundial · CEPAL · INEC Ecuador · BID Data · PNUD (IDH) · FMI</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="badge badge-purple">Gobernanza y democracia</div>
+
+      <p style="font-size:13px;color:#666">Freedom House · V-Dem · Polity · Varieties of Democracy · Transparency International</p>
+
+    </div>
+
+    <div class="card">
+
+      <div class="badge badge-coral">Electoral y participación</div>
+
+      <p style="font-size:13px;color:#666">CNE Ecuador · IDEA Internacional · PARLATINO · Comparative Constitutions Project</p>
+
+    </div>
+
+  </div>
+
+
+
+  <h3>Cómo usar los datos para justificar</h3>
+
+  <div class="card">
+
+    <p style="font-size:14px">Una buena justificación responde tres preguntas con datos:</p>
+
+    <ul class="checklist" style="margin-top:0.5rem">
+
+      <li><span class="check">▸</span><strong>Magnitud:</strong> ¿Qué tan grande es el problema? (porcentajes, tendencias, comparaciones internacionales)</li>
+
+      <li><span class="check">▸</span><strong>Relevancia:</strong> ¿A quiénes afecta y cómo? (grupos específicos, territorios, sectores)</li>
+
+      <li><span class="check">▸</span><strong>Urgencia:</strong> ¿Está cambiando? ¿Se está deteriorando? (series de tiempo, variación entre países)</li>
+
+    </ul>
+
+  </div>
+
+
+
+  <div class="example-box">
+
+    <div class="example-label">Ejemplo de párrafo de justificación bien construido</div>
+
+    <p style="margin:0;font-size:13px">"Según el Barómetro de las Américas (LAPOP, 2023), la confianza en los partidos políticos en Ecuador se ubica en 17.4 puntos sobre 100, el nivel más bajo en la historia de la serie y 8 puntos por debajo del promedio regional. Esta caída coincide con el aumento sostenido de la percepción de corrupción, que pasó del 54% al 71% entre 2018 y 2023 (Transparencia Internacional). Sin embargo, no existe evidencia de encuesta que desagregue estas tendencias por nivel subnacional ni que identifique los mecanismos actitudinales específicos que las explican."</p>
+
+  </div>
+
+
+
+  <h3>Lista de verificación</h3>
+
+  <ul class="checklist">
+
+    <li><span class="check">✓</span>Se citan al menos tres fuentes secundarias con año de publicación</li>
+
+    <li><span class="check">✓</span>Los datos usados corresponden al contexto geográfico del proyecto</li>
+
+    <li><span class="check">✓</span>Se menciona explícitamente qué no revelan los datos existentes</li>
+
+    <li><span class="check">✓</span>Las cifras son precisas (no "muchos" ni "la mayoría", sino porcentajes o índices)</li>
+
+    <li><span class="check">✓</span>Se conecta la evidencia con la necesidad de la encuesta propia</li>
+
+  </ul>
+
+</div>
+
+
+
+<!-- OPERACIONALIZACION -->
+
+<div id="operacional" class="section">
+
+  <div class="badge badge-teal">Entregable 4</div>
+
+  <h2 style="margin-top:0.25rem">Operacionalización de variables</h2>
+
+  <p style="color:#666;font-size:14px">El proceso de traducir conceptos abstractos en indicadores medibles a través de preguntas de encuesta.</p>
+
+
+
+  <h3>Jerarquía conceptual</h3>
+
+  <div class="card" style="overflow-x:auto">
+
+    <div class="flow">
+
+      <div class="flow-item">
+
+        <div class="badge badge-purple" style="display:block">Concepto</div>
+
+        <p style="font-size:12px;color:#666">Abstracción teórica<br><em>Confianza institucional</em></p>
+
+      </div>
+
+      <div style="display:flex;align-items:center;font-size:18px;color:#aaa;padding:0 4px">→</div>
+
+      <div class="flow-item">
+
+        <div class="badge badge-blue" style="display:block">Dimensión</div>
+
+        <p style="font-size:12px;color:#666">Aspecto del concepto<br><em>Confianza cognitiva</em></p>
+
+      </div>
+
+      <div style="display:flex;align-items:center;font-size:18px;color:#aaa;padding:0 4px">→</div>
+
+      <div class="flow-item">
+
+        <div class="badge badge-teal" style="display:block">Indicador</div>
+
+        <p style="font-size:12px;color:#666">Elemento observable<br><em>Honestidad percibida</em></p>
+
+      </div>
+
+      <div style="display:flex;align-items:center;font-size:18px;color:#aaa;padding:0 4px">→</div>
+
+      <div class="flow-item">
+
+        <div class="badge badge-amber" style="display:block">Ítem</div>
+
+        <p style="font-size:12px;color:#666">"¿Qué tan honesto considera al CNE?" (1–7)</p>
+
+      </div>
+
+    </div>
+
+  </div>
+
+
+
+  <h3>Niveles de medición</h3>
+
+  <div class="table-wrap">
+
+    <table>
+
+      <thead><tr><th>Nivel</th><th>Características</th><th>Ejemplo</th><th>Operaciones válidas</th></tr></thead>
+
+      <tbody>
+
+        <tr><td><span class="tag">Nominal</span></td><td>Categorías sin orden</td><td>Partido preferido, región</td><td>Frecuencias, moda</td></tr>
+
+        <tr><td><span class="tag">Ordinal</span></td><td>Categorías con orden, sin distancias iguales</td><td>Nivel de acuerdo (1–5)</td><td>Mediana, percentiles</td></tr>
+
+        <tr><td><span class="tag">Intervalo</span></td><td>Distancias iguales, cero arbitrario</td><td>Temperatura, año</td><td>Media, desviación estándar</td></tr>
+
+        <tr><td><span class="tag">Razón</span></td><td>Distancias iguales, cero absoluto</td><td>Ingreso, edad</td><td>Todas; incluyendo ratios</td></tr>
+
+      </tbody>
+
+    </table>
+
+  </div>
+
+
+
+  <h3>Ejemplo completo de operacionalización</h3>
+
+  <div class="card">
+
+    <div class="badge badge-purple">Concepto: Apoyo a la democracia</div>
+
+    <div class="table-wrap">
+
+      <table>
+
+        <thead><tr><th>Dimensión</th><th>Indicador</th><th>Pregunta en encuesta</th><th>Escala</th></tr></thead>
+
+        <tbody>
+
+          <tr><td>Preferencia de régimen</td><td>Evaluación comparativa</td><td>"La democracia puede tener problemas, pero es mejor que cualquier otra forma de gobierno"</td><td>Likert 1–7</td></tr>
+
+          <tr><td>Tolerancia política</td><td>Respeto al opositor</td><td>"¿Qué tan dispuesto/a estaría a votar por un candidato con quien no comparte ideas políticas?"</td><td>1–10</td></tr>
+
+          <tr><td>Participación cívica</td><td>Intención de voto</td><td>"Si las elecciones fueran este domingo, ¿qué tan probable es que usted vote?"</td><td>Nada / poco / algo / muy probable</td></tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </div>
+
+
+
+  <h3>Lista de verificación</h3>
+
+  <ul class="checklist">
+
+    <li><span class="check">✓</span>Cada concepto tiene al menos una dimensión definida</li>
+
+    <li><span class="check">✓</span>Cada indicador tiene al menos una pregunta de encuesta asociada</li>
+
+    <li><span class="check">✓</span>El nivel de medición de cada variable está especificado</li>
+
+    <li><span class="check">✓</span>Las escalas son coherentes con el análisis previsto</li>
+
+    <li><span class="check">✓</span>Se diferencia entre variable dependiente, independiente y de control</li>
+
+  </ul>
+
+</div>
+
+
+
+<!-- CODEBOOK -->
+
+<div id="codebook" class="section">
+
+  <div class="badge badge-blue">Entregable 5</div>
+
+  <h2 style="margin-top:0.25rem">Codebook</h2>
+
+  <p style="color:#666;font-size:14px">Documento técnico que describe cada variable de la base de datos de manera que cualquier analista pueda entender y usar el dataset sin asistencia adicional.</p>
+
+
+
+  <h3>¿Por qué importa el codebook?</h3>
+
+  <p style="font-size:14px">El codebook es el contrato técnico entre el equipo consultor y el cliente. Sin él, la base de datos es opaca e inutilizable. Organismos como el BID y USAID exigen codebooks antes de aceptar una base de datos como entrega final.</p>
+
+
+
+  <h3>Estructura de una entrada de codebook</h3>
+
+  <div class="card">
+
+    <div class="table-wrap">
+
+      <table>
+
+        <thead><tr><th>Campo</th><th>Descripción</th><th>Ejemplo</th></tr></thead>
+
+        <tbody>
+
+          <tr><td><code>Nombre de variable</code></td><td>Etiqueta corta en el dataset</td><td><code>conf_cne</code></td></tr>
+
+          <tr><td><code>Etiqueta</code></td><td>Descripción completa</td><td>Confianza en el CNE</td></tr>
+
+          <tr><td><code>Pregunta en encuesta</code></td><td>Texto exacto del cuestionario</td><td>"¿Hasta qué punto tiene confianza en el Consejo Nacional Electoral?"</td></tr>
+
+          <tr><td><code>Tipo</code></td><td>Numérica / Cadena / Binaria</td><td>Numérica</td></tr>
+
+          <tr><td><code>Nivel de medición</code></td><td>Nominal / Ordinal / Intervalo / Razón</td><td>Ordinal</td></tr>
+
+          <tr><td><code>Categorías / Valores</code></td><td>Etiquetas para cada código</td><td>1=Nada · 2 · 3 · 4 · 5 · 6 · 7=Mucho</td></tr>
+
+          <tr><td><code>Valores perdidos</code></td><td>Códigos usados para NS/NR</td><td>88=No sabe · 98=No responde · 99=No aplica</td></tr>
+
+          <tr><td><code>Módulo</code></td><td>Sección del cuestionario</td><td>Módulo B: Confianza institucional</td></tr>
+
+          <tr><td><code>Fuente / Referencia</code></td><td>Si viene de instrumento validado</td><td>LAPOP 2023, ítem B21</td></tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </div>
+
+
+
+  <h3>Convenciones de nomenclatura</h3>
+
+  <div class="grid2">
+
+    <div class="card">
+
+      <div class="badge badge-blue">Recomendadas</div>
+
+      <ul class="checklist">
+
+        <li><span class="check">✓</span>Nombres cortos (máx. 12 caracteres)</li>
+
+        <li><span class="check">✓</span>Sin espacios ni tildes</li>
+
+        <li><span class="check">✓</span>Prefijo temático: <code>conf_</code>, <code>part_</code>, <code>dem_</code></li>
+
+        <li><span class="check">✓</span>Minúsculas y guión bajo</li>
+
+      </ul>
+
+    </div>
+
+    <div class="card">
+
+      <div class="badge badge-coral">Evitar</div>
+
+      <ul class="checklist">
+
+        <li><span class="check">✗</span><code>Pregunta_1</code>, <code>var001</code> (sin significado)</li>
+
+        <li><span class="check">✗</span><code>ConfianzaGobierno</code> (demasiado largo)</li>
+
+        <li><span class="check">✗</span>Tildes o ñ: <code>nación</code></li>
+
+        <li><span class="check">✗</span>Espacios: <code>conf gobierno</code></li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+
+
+  <h3>Tratamiento de valores perdidos</h3>
+
+  <div class="card">
+
+    <div class="table-wrap">
+
+      <table>
+
+        <thead><tr><th>Código</th><th>Significado</th><th>Cuándo usarlo</th></tr></thead>
+
+        <tbody>
+
+          <tr><td><code>88</code></td><td>No sabe</td><td>La persona declara no tener opinión o información</td></tr>
+
+          <tr><td><code>98</code></td><td>No responde</td><td>La persona se niega a responder</td></tr>
+
+          <tr><td><code>99</code></td><td>No aplica</td><td>La pregunta no corresponde a ese encuestado (filtro)</td></tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+
+  </div>
+
+
+
+  <h3>Lista de verificación</h3>
+
+  <ul class="checklist">
+
+    <li><span class="check">✓</span>Cada variable tiene nombre, etiqueta, pregunta y categorías</li>
+
+    <li><span class="check">✓</span>Los valores perdidos están documentados y son consistentes</li>
+
+    <li><span class="check">✓</span>Los nombres de variable siguen una convención coherente</li>
+
+    <li><span class="check">✓</span>Se indica el módulo o sección del cuestionario de cada variable</li>
+
+    <li><span class="check">✓</span>Las variables derivadas o índices tienen su fórmula de construcción</li>
+
+    <li><span class="check">✓</span>El codebook puede abrirse independientemente de la base de datos</li>
+
+  </ul>
+
+</div>
+
+
+
+<script>
+
+function show(id){
+
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+
+  document.getElementById(id).classList.add('active');
+
+  var ids=['intro','propuesta','problema','justificacion','operacional','codebook'];
+
+  document.querySelectorAll('.nav-btn')[ids.indexOf(id)].classList.add('active');
+
+}
+
+</script>
+
+</body>
+
+</html>
